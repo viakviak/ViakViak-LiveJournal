@@ -110845,6 +110845,149 @@ exec spAddArticle 1511412, N'Что в имени твоём: Jensen Huang(ан�
 ';
 GO
 
+exec spAddArticle 1512700, N'Прямой перевод: Burlesque(бЁрлэск`англ:бурлеск,эстрадное представление)', N'english, вяк, искусство, перевод, слова', N'
+<article><header><h1 viak="translation">Burlesque(бЁрлэск`англ:бурлеск,эстрадное представление)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Burlesque"(бЁрлэск`англ:бурлеск,эстрадное представление) близко по звучанию и смыслу к русскому слову "бурлящее"
+</span><span viak="description">
+Слово "Burlesque"(бЁрлэск`англ:бурлеск,эстрадное представление) близко по звучанию и смыслу к русскому слову "бурлящее" при учете перехода "<a href="http://viakviak.livejournal.com/52993.html" target="_blank">СК-Щ</a>"
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="https://www.youtube.com/watch?v=mw8yzcMtOVI" target="_blank">Cher - Welcome To Burlesque</a>
+
+<a href="http://viakviak.livejournal.com/52993.html" target="_blank">Переход: СТ/ШТ - Щ - СК/СГ/СХ/СЧ</a>
+<a href="http://viakviak.livejournal.com/207378.html" target="_blank"><b>Л</b>юбая из букв [ЩшчЖ] может переходить в любое двух-буквенное сочетание из [Сзц][ТдКгх] и обратно</a>
+<a href="http://viakviak.livejournal.com/655338.html" target="_blank"><b>С</b>лово "Acrobat"(англ:акробат) - это обратная калька с русского слова "прыгать"</a>
+<a href="http://viakviak.livejournal.com/1469911.html" target="_blank"><b>С</b>лово "Bravo"(англ:браво) близко по звучанию и смыслу к русскому слову "право" в значении "управился справился правильно"</a>
+<a href="http://viakviak.livejournal.com/436442.html" target="_blank"><b>А</b>нглийское слово "Comedy"(англ:комедия,звук:кАмэди) - это калька с русских слов "шуметь, хамить"</a>
+<a href="http://viakviak.livejournal.com/573877.html" target="_blank"><b>С</b>лово Culture(кАлчэр`англ:культура) - это калька с русской фразы "уклад творить"</a>
+<a href="http://viakviak.livejournal.com/749746.html" target="_blank"><b>С</b>лово "Role"(рол`англ:роль)  - это калька с русского слова "орал"</a>
+<a href="http://viakviak.livejournal.com/988616.html" target="_blank"><b>С</b>лово "Song"(сонг`англ:песня) близко по звучанию и смыслу русскому слову "звонкая"</a>
+<a href="http://viakviak.livejournal.com/289271.html" target="_blank"><b>С</b>лово "Петь" - это калька со слова "выть"</a>
+<a href="http://viakviak.livejournal.com/1348505.html" target="_blank"><b>С</b>лово "Вирши"(устар:стихи) близко по звучанию и смыслу к фразе "в речи" в значении "части речи, стихи, строфы"</a>
+<a href="http://viakviak.livejournal.com/278284.html" target="_blank"><b>С</b>лово "Драма" - это обратная калька со слова "мертвый"</a>
+<a href="http://viakviak.livejournal.com/188397.html" target="_blank"><b>С</b>лово "Мелодия" - это калька со слова "молотить"</a>
+<a href="http://viakviak.livejournal.com/188528.html" target="_blank"><b>С</b>лово "Музыка" - это обратная калька со слова "Шум"</a>
+<a href="http://viakviak.livejournal.com/279381.html" target="_blank"><b>С</b>лово "Скоморох" - это калька с фразы "шум-морока"</a>
+<a href="http://viakviak.livejournal.com/569923.html" target="_blank"><b>С</b>лово "Танец" - это калька со слова "тянеца" в смысле "тянуться"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1512781, N'Прямой перевод: Ball(бол`англ:мяч)', N'"лик", english, вяк, перевод, слова, спорт, тело', N'
+<article><header><h1 viak="translation">Ball(бол`англ:мяч)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Ball"(бол`англ:мяч) близко по обратному звучанию и смыслу к русскому слову "лоб" в значении "голова, округлый"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/89863.html" target="_blank"><b>М</b>яч - мягкий</a>
+<a href="http://viakviak.livejournal.com/177822.html" target="_blank"><b>А</b>нглийское слово "Sport" - это калька с русского слова "спорить"</a>
+<a href="http://viakviak.livejournal.com/25640.html" target="_blank"><b>И</b>гра Футбол эзотерически представляет разметкой поля двух гиганских борцов, которые "оживляются" игроками противоборствующих команд, которые пытаются загнать "яйцо" в "зад" другому борцу</a>
+<a href="http://viakviak.livejournal.com/946239.html" target="_blank"><b>С</b>лово "Golf"(голф`англ:гольф) - это калька с русского слова "голова" в смысле "закатить голову в лаз"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1513208, N'Прямой перевод: Graph(граф`англ:кривая)', N'english, вяк, перевод, слова', N'
+<article><header><h1 viak="translation">Graph(граф`англ:кривая)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Graph"(граф`англ:кривая) близко по звучанию и смыслу к русскому слову "криво"
+</span><span viak="description">
+Слово "Graph"(граф`англ:кривая) близко по звучанию и смыслу к русскому слову "криво" при учете перехода "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Ф-В</a>".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
+<a href="http://viakviak.livejournal.com/72209.html" target="_blank"><b>К</b>омпонента [Кгхч]Р имеет значения "скрытый, защищенный, крепкий, покрытый, кривой, неровный"</a>
+<a href="http://viakviak.livejournal.com/492561.html" target="_blank"><b>С</b>лово "Черта" - это калька со слова "крыта" в смысле "кроить" в значении "предназначенная для `закрывания` очерченной области"</a>
+<a href="http://viakviak.livejournal.com/590581.html" target="_blank"><b>Т</b>итул "Граф" - это калька с русского слова "кровь" в смысле "знатной крови"</a>
+<a href="http://viakviak.livejournal.com/1311695.html" target="_blank"><b>С</b>лово "Герб" близко по звучанию и смыслу к слову "кровь" в значении "унаследован по крови"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1513217, N'Что в имени твоём: Будённый', N'вяк, имя, оружие, слова', N'
+<article><header><h1 viak="name">Будённый
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Фамилия полководца Красной Армии "Будённый" близко по звучанию и смыслу к слову "будить" в значении "разбуженный"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/78618.html" target="_blank"><b>"</b>Н" в конце слова может означать "принадлежность", "собственность" как в случае суффихов "-ин", "ан", зависимый, новый. "Н" в начале слова может означать "нет", как в случае приставки "не-"</a>
+<a href="http://viakviak.livejournal.com/1448220.html" target="_blank"><b>С</b>лово "Будить" близко по звучанию и смыслу к слову "видеть" в смысле "начать видеть"</a>
+<a href="http://viakviak.livejournal.com/961593.html" target="_blank"><b>С</b>лово "Бдеть" - это калька со слова "будить" в смысле "не спать"</a>
+<a href="http://viakviak.livejournal.com/299297.html" target="_blank"><b>С</b>лово "Бдительный" - это производное от слова "будить"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1513611, N'Что в имени твоём: Вишня', N'вяк, растение, слова', N'
+<article><header><h1 viak="word">Вишня
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Вишня" близко по звучанию и смыслу к возможному слову "вязаный" в значении "связанные ягоды" с оттенком "висящие"
+</span><span viak="description">
+Слово "Вишня" близко по звучанию и смыслу к возможному слову "вязаный" в значении "связанный" с оттенком "висящие" при переходе "<a href="http://viakviak.livejournal.com/50841.html" target="_blank">Ш-З</a>"
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
+<a href="http://viakviak.livejournal.com/111725.html" target="_blank">Переход: Щ - Ш</a>
+<a href="http://viakviak.livejournal.com/50841.html" target="_blank">Переход: Щ - С</a>
+<a href="http://viakviak.livejournal.com/684016.html" target="_blank"><b>С</b>лово "Висеть" - это калька со слова "вязать" в смысле "подвязанное"</a>
+<a href="http://viakviak.livejournal.com/902824.html" target="_blank"><b>С</b>лово "Клубника" - это калька со слова "клубни" в смысле "клубень-(ягод)ка"</a>
+<a href="http://viakviak.livejournal.com/902996.html" target="_blank"><b>С</b>лово "Apple"(эпл`англ:яблоко) - это первая половина русского слова "яблоко"</a>
+<a href="http://viakviak.livejournal.com/194650.html" target="_blank"><b>С</b>лово "Яйцо" - это калька со слова "висеть"</a>
+<a href="http://viakviak.livejournal.com/77503.html" target="_blank"><b>И</b>исус Христос - висящий на кресте</a>
+<a href="http://viakviak.livejournal.com/534351.html" target="_blank"><b>С</b>лово "Ветка" - это калька с возможных слов "ведок, ведуха" в смысле "ведущая"</a>
+<a href="http://viakviak.livejournal.com/296985.html" target="_blank"><b>С</b>лово "Лист" - это калька со слова "лежать"</a>
+<a href="http://viakviak.livejournal.com/908618.html" target="_blank"><b>С</b>лово "Яблоко" созвучно слову "Благо"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1513938, N'Прямой перевод: Calligraphy(калИграфи`англ:каллиграфия)', N'"крыть", english, вяк, перевод, слова', N'
+<article><header><h1 viak="translation">Calligraphy(калИграфи`англ:каллиграфия)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Calligraphy"(калИграфи`англ:каллиграфия) разложенное как "calli-graphy" близко по звучанию и смыслу к русской фразе "коли криво" в значении "накалывыть кривые"
+</span><span viak="description">
+Слово "Calligraphy"(калИграфи`англ:каллиграфия) разложенное как "calli-graphy" близко по звучанию и смыслу к русской фразе "коли криво" в значении "накалывыть кривые" при учете перехода "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Ф-В</a>".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
+<a href="http://viakviak.livejournal.com/72209.html" target="_blank"><b>К</b>омпонента [Кгхч]Р имеет значения "скрытый, защищенный, крепкий, покрытый, кривой, неровный"</a>
+<a href="http://viakviak.livejournal.com/1513208.html" target="_blank"><b>С</b>лово "Graph"(граф`англ:кривая) близко по звучанию и смыслу к русскому слову "криво"</a>
+<a href="http://viakviak.livejournal.com/492561.html" target="_blank"><b>С</b>лово "Черта" - это калька со слова "крыта" в смысле "кроить" в значении "предназначенная для `закрывания` очерченной области"</a>
+<a href="http://viakviak.livejournal.com/439731.html" target="_blank"><b>А</b>нглийское слово "Crevice(англ:щель трещина,звук:крЭвис)" - это калька с возможного русского слова "кривастая" в смысле "скрытая, кривая"</a>
+<a href="http://viakviak.livejournal.com/1489099.html" target="_blank"><b>С</b>лово "Crevice"(крЭвис`англ:щель) близко по звучанию и смыслу к русскому слову "кривись" в значении "кривость, кривизна, кривое"</a>
+<a href="http://viakviak.livejournal.com/1417937.html" target="_blank"><b>С</b>лово "Screw"(скрю`англ:шуруп,винт) близко по звучанию и смыслу к русскому слову "скривить" или по обратному звучанию "врезать, вращать"</a>
+<a href="http://viakviak.livejournal.com/1155588.html" target="_blank"><b>С</b>лово "Scroll"(скрол`англ:свиток,прокрутка) близко по звучанию и смыслу к русским словам "скрыл, скривил"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -110879,11 +111022,11 @@ nav.FindArticles N'карбован'
 SELECT COUNT(*) FROM dbo.Article  
 
 nav.FindArticles N'Парнас';
-nav.FindArticles N'искра';
-nav.FindInTitle N'ПОЛ', 0, 9999999;
+nav.FindArticles N'Гвидон';
+nav.FindInTitle N'man', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
-nav.FindArticlesByLabel N'сказка';
+nav.FindArticlesByLabel N'растение';
 nav.FindArticlesByLabel2 N'сказка', N'бог';
 nav.GetArticle 100740
 nav.GetArticle 141266
