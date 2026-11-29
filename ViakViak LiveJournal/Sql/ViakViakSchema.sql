@@ -110988,6 +110988,86 @@ exec spAddArticle 1513938, N'Прямой перевод: Calligraphy(калИг
 ';
 GO
 
+exec spAddArticle 1514211, N'Прямой перевод: Capital(кЭпитал`англ:капитал)', N'english, вяк, деньги, перевод, слова', N'
+<article><header><h1 viak="translation">Capital(кЭпитал`англ:капитал)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Capital"(кЭпитал`англ:капитал) близко по звучанию и смыслу к русскому слову "копитель" в значении "копить" с оттенком "копать, закапывать"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/406969.html" target="_blank"><b>С</b>лово "Копить" - это обратная калька со слова "пихать"</a>
+<a href="http://viakviak.livejournal.com/1153971.html" target="_blank"><b>С</b>лово "Копать" близко по звучанию и смыслу к слову "хапать" и обратному прочтению слова "пихать" в значении "вбирать, забирать"</a>
+<a href="http://viakviak.livejournal.com/505156.html" target="_blank"><b>С</b>лово "Купать" - это обратная калька со слова "пихать" в смысле "пихать в воду"</a>
+<a href="http://viakviak.livejournal.com/483404.html" target="_blank"><b>А</b>нглийское слово "Cost"(англ:расходы,звук:кост) - это калька с русских слов "кошт, кушать"</a>
+<a href="http://viakviak.livejournal.com/1380080.html" target="_blank"><b>С</b>лово "Стоимость" близко по звучанию и смыслу к слову "стоим" в значении "стоим на цене, остановка торговых переговоров на взаимоприемлемой цене"</a>
+<a href="http://viakviak.livejournal.com/483151.html" target="_blank"><b>С</b>лово "Цена" - это калька со слова "знать"</a>
+<a href="http://viakviak.livejournal.com/1364342.html" target="_blank"><b>С</b>лово "Price"(прайс`англ:цена) близко по звучанию и смыслу к русскому слову "просить" в значении "запросить цену"</a>
+<a href="http://viakviak.livejournal.com/723951.html" target="_blank"><b>С</b>лово "Куш" - это калька со слов "кушать, кусать" в смысле "откусить"</a>
+<a href="http://viakviak.livejournal.com/935276.html" target="_blank"><b>С</b>лово "Барыш" - это обратная калька со слова "жировать"</a>
+<a href="http://viakviak.livejournal.com/545716.html" target="_blank"><b>С</b>лово "Выгода" - это калька со слов "выход, приход, погодить, выждать" в смысле "отложенная во времени прибыль"</a>
+<a href="http://viakviak.livejournal.com/723640.html" target="_blank"><b>С</b>лово "Cash"(кэш`англ:наличные деньги) - это калька с русского слова "куш"</a>
+<a href="http://viakviak.livejournal.com/966454.html" target="_blank"><b>С</b>лово "Cent"(сэнт`англ:цент) - это калька с русского слова "ценить" в смысле "ценность"</a>
+<a href="http://viakviak.livejournal.com/938231.html" target="_blank"><b>С</b>лово "Coin"(койн`англ:монета) - это калька с русского слова "огонь" в смысле "выплавленная"</a>
+<a href="http://viakviak.livejournal.com/1454679.html" target="_blank"><b>С</b>лово "Economy"(икАнами`англ:экономика) близко по обратному звучанию и смыслу к русскому слову "менка" в значении "менять, обмен"</a>
+<a href="http://viakviak.livejournal.com/653016.html" target="_blank"><b>С</b>лово "Fiscal"(фискл`англ:фискальный,финансовый) - это калька с русского слова "взыскал"</a>
+<a href="http://viakviak.livejournal.com/658176.html" target="_blank"><b>С</b>лово "Dollar"(даллр`англ:доллар) - это калька с русского слова "делить" в смысле "делённый,рубленный"</a>
+<a href="http://viakviak.livejournal.com/514296.html" target="_blank"><b>И</b>тальянское слово "Moneta"(ит:валюта,звук:монЭта) - это калька с русского слова "менять"</a>
+<a href="http://viakviak.livejournal.com/57742.html" target="_blank"><b>M</b>oney(англ:деньги) = менять, обменивать, мне, для меня</a>
+<a href="http://viakviak.livejournal.com/846777.html" target="_blank"><b>С</b>лово "Кошель" - это калька со слова "хожа" в смысле "ходил, для хождения"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1514447, N'Парнас', N'вяк, сказка, слова, топоним', N'
+<article><header><h1 viak="name">Парнас
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Название горы "Парнас" близко по звучанию и смыслу к слову "парная" в значение "испускающая пар"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="https://www.youtube.com/@stori3.14/videos" target="_blank">История Пи</a>. <a href="https://www.youtube.com/watch?v=jSQ3akJ_9tU" target="_blank">Тайна Парнасов Петербурга</a>
+
+<a href="http://viakviak.livejournal.com/1514581.html" target="_blank"><b>С</b>лово "Furnace"(фЁрнас`англ:печь) близко по звучанию и смыслу к русскому слову "парные" в значении "испускающие пар"</a>
+<a href="http://viakviak.livejournal.com/614563.html" target="_blank"><b>И</b>мя "Apollo"(англ:Аполлон) - это калька с русского слова "опалён"</a>
+<a href="http://viakviak.livejournal.com/668810.html" target="_blank"><b>И</b>мя титана древнегреческой мифологии "Atlas"(англ:Атлант) - это калька с русского названия одиннадцатого астрологического знака "Водолей"</a>
+<a href="http://viakviak.livejournal.com/484193.html" target="_blank"><b>А</b>нглийское имя римского бога "Bacchus"(англ:Вакх Бахус,звук:бАкэс) - это калька с русского слова "вкус"</a>
+<a href="http://viakviak.livejournal.com/844324.html" target="_blank"><b>И</b>мя "Mars"(англ:Марс) созвучно с русским словом "мороз" - это калька с русской фразы "мор разит" в смысле "сражает смертью"</a>
+<a href="http://viakviak.livejournal.com/614072.html" target="_blank"><b>И</b>мя "Pegasus"(англ:Пегас) - это калька с русского слова "бегающий"</a>
+<a href="http://viakviak.livejournal.com/667792.html" target="_blank"><b>С</b>лово "Eros"(англ:Эрос) - это калька с русского слова "вырос" в смысле "пенис вырос"</a>
+<a href="http://viakviak.livejournal.com/889528.html" target="_blank"><b>С</b>лово "Атлант" - это калька со слова "удлинить" в смысле "удлинённый, длинный, высокий"</a>
+<a href="http://viakviak.livejournal.com/484556.html" target="_blank"><b>И</b>мя римского бога "Вакх" - это калька с русского слова "бочка"</a>
+<a href="http://viakviak.livejournal.com/1303090.html" target="_blank"><b>С</b>вятое место откуда Зевс посылал молнии "Олимп" близко по звучанию и смыслу к русскому слову "лампа"</a>
+<a href="http://viakviak.livejournal.com/232281.html" target="_blank"><b>И</b>мя "Фаэтон" - это калька со слова "падение"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1514581, N'Прямой перевод: Furnace(фЁрнас`англ:печь)', N'english, вяк, огонь, перевод, слова', N'
+<article><header><h1 viak="transation">Furnace(фЁрнас`англ:печь)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Furnace"(фЁрнас`англ:печь) близко по звучанию и смыслу к русскому слову "парные" в значении "испускающие пар"
+</span><span viak="description">
+Слово "Furnace"(фЁрнас`англ:печь) близко по звучанию и смыслу к русскому слову "парные" в значении "испускающие пар" при учете окончания множественного числа "-С".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/1121067.html" target="_blank"><b>О</b>кончание "С" имеет значение "продукт, результат"</a>
+<a href="http://viakviak.livejournal.com/1514447.html" target="_blank"><b>Н</b>азвание горы "Парнас" близко по звучанию и смыслу к слову "парная" в значение "испускающая пар"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111022,8 +111102,8 @@ nav.FindArticles N'карбован'
 SELECT COUNT(*) FROM dbo.Article  
 
 nav.FindArticles N'Парнас';
-nav.FindArticles N'Гвидон';
-nav.FindInTitle N'man', 0, 9999999;
+nav.FindArticles N'furna';
+nav.FindInTitle N'пар', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'растение';
