@@ -40633,6 +40633,7 @@ exec spAddArticle 470481, N'Что в символе твоём: Лев', N'engl
 <a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
 <a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
 <a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
 </footer></lj-cut></article>
 ';
 GO
@@ -52715,6 +52716,7 @@ exec spAddArticle 675505, N'Прямой перевод: Hydro(хАйдро`ан
 <a href="http://viakviak.livejournal.com/62323.html" target="_blank">Слова Вода лежит в смысловом поле "ведать", "видеть", "водить", "движение"</a>
 <a href="http://viakviak.livejournal.com/443819.html" target="_blank">Слово "Вода" - это калька со слова "падать"</a>
 <a href="http://viakviak.livejournal.com/191812.html" target="_blank">Латинское слово Aqua - это переосмысленное русское слово "океан"</a>
+<a href="http://viakviak.livejournal.com/1330003.html" target="_blank"><b>С</b>лово "Oasis"(англ:оазис) близко по звучанию и смыслу к русскому слову "высос" в значении "высос воды,источник" при учете выпадения "В</a>
 <a href="http://viakviak.livejournal.com/221537.html" target="_blank">Слово "Пот" - это калька со слова "поток"</a>
 <a href="http://viakviak.livejournal.com/573234.html" target="_blank">Слово "Поток" - это калька со слова "потёк"</a>
 <a href="http://viakviak.livejournal.com/189683.html" target="_blank">Английское слово "Tea" - это обратная калька с русского слова "яд" в значении "вода" в смысле "водяная настойка"</a>
@@ -52722,6 +52724,7 @@ exec spAddArticle 675505, N'Прямой перевод: Hydro(хАйдро`ан
 <a href="http://viakviak.livejournal.com/186562.html" target="_blank">Слово "Какао" - это калька со слова "aqua"(лат:вода,звук:аква)</a>
 <a href="http://viakviak.livejournal.com/93693.html" target="_blank">Слово Кофе по видимому происходит от испанского слова aqua(исп:вода,звук:агва)</a>
 <a href="http://viakviak.livejournal.com/186198.html" target="_blank">Слово "Чай" - это обратная калька со слова "aqua"(лат:вода,звук:аква)</a>
+<a href="http://viakviak.livejournal.com/1443407.html" target="_blank"><b>С</b>лово "Кефир" близко по звучанию и смыслу к слову "aqua"(Аква`англ:вода,жидкость,раствор)</a>
 <a href="http://viakviak.livejournal.com/322325.html" target="_blank">Слово "Яд" - это калька со слова "вода"</a>
 <a href="http://viakviak.livejournal.com/394423.html" target="_blank">Слово "Ход" - это обратная калька от слова "дух" в смысле "одушевленный" в значении "способный к движению"</a>
 <a href="http://viakviak.livejournal.com/172318.html" target="_blank">Я использую выражение "одно слово - это калька с другого слова" в значении "слова, которые близки как по звучанию/написанию, так и по смыслу"</a>
@@ -111068,6 +111071,49 @@ exec spAddArticle 1514581, N'Прямой перевод: Furnace(фЁрнас`�
 ';
 GO
 
+exec spAddArticle 1515667, N'Прямой перевод: Thin(тин`англ:тонкий)', N'"тянуть", english, вяк, перевод, слова', N'
+<article><header><h1 viak="translation">Thin(тин`англ:тонкий)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Thin"(тин`англ:тонкий) близко по звучанию и смыслу к русскому слову "тяни" в значении "тянутый, вытянутый, тонкий"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/117104.html" target="_blank"><b>С</b>лово "Туника" - это калька со слова "тонкая"</a>
+<a href="http://viakviak.livejournal.com/217086.html" target="_blank"><b>С</b>лово "Штаны" - это калька со слова "стянуть"</a>
+<a href="http://viakviak.livejournal.com/754981.html" target="_blank"><b>С</b>лово "Кнут" - это обратная калька со слов "тонкий, тянучий"</a>
+<a href="http://viakviak.livejournal.com/154221.html" target="_blank"><b>С</b>лово "Канат" - это обратная калька со слова "тянущий"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1515848, N'Прямой перевод: Finland(фИнлэнд`англ:Финляндия)', N'english, вяк, слова', N'
+<article><header><h1 viak="translation">Finland(фИнлэнд`англ:Финляндия)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Finland"(фИнлэнд`англ:Финляндия) близко по звучанию и смыслу к английской фразе "thin land"(фин лэнд`англ:тонкая земля, узкая полоска земли)
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/1515667.html" target="_blank"><b>С</b>лово "Thin"(тин`англ:тонкий) близко по звучанию и смыслу к русскому слову "тяни" в значении "тянутый, вытянутый, тонкий"</a>
+<a href="http://viakviak.livejournal.com/772251.html" target="_blank"><b>С</b>лово "Швеция" - это обратная калька со слов "сечь" в смысле "независимая"</a>
+<a href="http://viakviak.livejournal.com/1090232.html" target="_blank"><b>Н</b>азвание страны "Lithuania"(литуЭниа`англ:Литва) близко по звучанию и смыслу к русскому названию "Ливония"</a>
+<a href="http://viakviak.livejournal.com/942614.html" target="_blank"><b>Н</b>азвание страны "Rzeczpospolita"(жЭч-посполИта`пол:Речь Посполитая) разложенное как "Rzecz Pospolita" - это калька с русского выражения "речь позволить" в смысле "позволить решение" в значении "требуется единогласие"</a>
+<a href="http://viakviak.livejournal.com/116054.html" target="_blank"><b>С</b>амо-название страны "Polska" - это калька со слова "Польша"</a>
+<a href="http://viakviak.livejournal.com/554759.html" target="_blank"><b>Н</b>аименование "Palestine"(пАлэстайн`англ:Палестина) созвучно возможному слову "Польщина" в смысле "Польша"</a>
+<a href="http://viakviak.livejournal.com/1470890.html" target="_blank"><b>Н</b>азвание страны "Россия" близко по обратному звучанию и смыслу к фразе "Я царь"</a>
+<a href="http://viakviak.livejournal.com/764059.html" target="_blank"><b>С</b>лово "Венгрия" - это калька с фразы "Вена-гория" в смысле "Вена горная"</a>
+<a href="http://viakviak.livejournal.com/764381.html" target="_blank"><b>С</b>лово "Vienna"(виЭна`англ:Вена) - это обратная калька с русского слова "новь" в смысле "новый город"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111101,9 +111147,9 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'Парнас';
-nav.FindArticles N'furna';
-nav.FindInTitle N'пар', 0, 9999999;
+nav.FindArticles N'сиречь';
+nav.FindArticles N'Свет';
+nav.FindInTitle N'тонк', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'растение';
