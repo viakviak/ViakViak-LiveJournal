@@ -67255,11 +67255,11 @@ GO
 exec spAddArticle 918943, N'Что в имени твоём: Медведь', N'"жать", вяк, животное, слова', N'
 <article><header><h1 viak="word">Медведь
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
-Название животного "Медведь" - это калька со слова "надавить" в смысле "давящий" как тактика медведя в драке
+Название животного "Медведь" - это калька с фразы "мять-давить" как тактика медведя в драке
 </span><span viak="description">
-Название животного "Медведь" - это калька со слова "надавить" в смысле "давящий" как тактика медведя в драке при учете перехода "<a href="http://viakviak.livejournal.com/918737.html" target="_blank">М-Н</a>".
+Название животного "Медведь" - это калька с фразы "мять-давить" как тактика медведя в драке при учете перехода "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Т-Д</a>"
 </span><lj-cut><h3>Ссылки</h3><span viak="reference">
-<a href="http://viakviak.livejournal.com/918737.html" target="_blank">Существует устойчивый фонетический или символьный переход от "М" то "Н" и обратно</a>
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
 <a href="http://viakviak.livejournal.com/334457.html" target="_blank">Английское слово "Bear"(англ:медведь;бЭар) - это калька со слова "бурый"</a>
 <a href="http://viakviak.livejournal.com/760364.html" target="_blank">Слово "Grizzly"(грЫзли`англ:гризли) - это калька с русского слова "грызли" в смысле "загрызли"</a>
 <a href="http://viakviak.livejournal.com/334623.html" target="_blank">Слово "Берлога" - это калька с фразы "бурова логово" в смысле "логово медведя"</a>
@@ -111149,14 +111149,14 @@ nav.FindArticles N'карбован'
 SELECT COUNT(*) FROM dbo.Article  
 
 nav.FindArticles N'единорог';
-nav.FindArticles N'Свет';
+nav.FindArticles N'медведь';
 nav.FindInTitle N'тонк', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'растение';
 nav.FindArticlesByLabel2 N'сказка', N'бог';
 nav.GetArticle 100740
-nav.GetArticle 141266
+nav.GetArticle 918943
 nav.GetRandom;
 nav.RefCount 126559
  exec nav.GetSpecialArticles;
