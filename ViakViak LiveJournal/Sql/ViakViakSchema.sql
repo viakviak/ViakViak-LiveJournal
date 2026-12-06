@@ -81836,7 +81836,7 @@ exec spAddArticle 1153585, N'Что бы это значило: Пытать', N
 ';
 GO
 
-exec spAddArticle 1153971, N'Что бы это значило: Копать', N'вяк, слова, технология', N'
+exec spAddArticle 1153971, N'Что бы это значило: Копать', N'"пихать", вяк, слова, технология', N'
 <article><header><h1 viak="word">Копать
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
 Слово "Копать" близко по звучанию и смыслу к слову "хапать" и обратному прочтению слова "пихать" в значении "вбирать, забирать"
@@ -81849,6 +81849,8 @@ exec spAddArticle 1153971, N'Что бы это значило: Копать', N
 <a href="http://viakviak.livejournal.com/505039.html" target="_blank">Английское слово "Scoop"(англ:совок,звук:скуп) - это калька с русских слов "скубить щипать вскопать"</a>
 <a href="http://viakviak.livejournal.com/505156.html" target="_blank">Слово "Купать" - это обратная калька со слова "пихать" в смысле "пихать в воду"</a>
 <a href="http://viakviak.livejournal.com/407438.html" target="_blank">Профанное слово "Ховать" - это калька со слова "копить" и обратная калька со слова "пихать"</a>
+<a href="http://viakviak.livejournal.com/134935.html" target="_blank"><b>С</b>лово "Копыто" близко по звучанию и смыслу к слову "копать" и обратному звучанию слова "тапки" в смысле "топать, топтать"</a>
+<a href="http://viakviak.livejournal.com/497621.html" target="_blank"><b>С</b>лово "Тапки" - это калька со слова "топать" и обратная калька со слова "путь"</a>
 <a href="http://viakviak.livejournal.com/406969.html" target="_blank">Слово "Копить" - это обратная калька со слова "пихать"</a>
 <a href="http://viakviak.livejournal.com/565550.html" target="_blank">Слово "Shop"(шап`англ:магазин) - это калька с русского слова "скопить" в смысле "скопление товаров"</a>
 <a href="http://viakviak.livejournal.com/513772.html" target="_blank">Слово "Паук" - это калька со слова "вьюк" и обратная калька со слов "хапать, губить"</a>
@@ -111115,6 +111117,26 @@ exec spAddArticle 1515848, N'Прямой перевод: Finland(фИнлэнд
 ';
 GO
 
+exec spAddArticle 1516594, N'Прямой перевод: Sturgeon(стЁрджэн`англ:осётр)', N'english, слова, вяк, перевод, животное', N'
+<article><header><h1 viak="translation">Sturgeon(стЁрджэн`англ:осётр)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Sturgeon"(стЁрджэн`англ:осётр) расложенное как "stur-geon" близко по звучанию и смыслу к фразе "осётр-жена" в значении "самка осетра с икрой"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/175503.html" target="_blank"><b>А</b>нглийское слово "Fish" - это калька с русского слова "пища"</a>
+<a href="http://viakviak.livejournal.com/66891.html" target="_blank"><b>П</b>редставляется, что слово River(англ:река) может соответствовать русским словам Рыба, Рыбарь, Рыбак</a>
+<a href="http://viakviak.livejournal.com/366935.html" target="_blank"><b>С</b>лово "Карп" - это калька со слова "горб"</a>
+<a href="http://viakviak.livejournal.com/992365.html" target="_blank"><b>С</b>лово "Река" близко по звучанию и смыслу к слову "рука" в смысле "рукав" в значении "один из рукавов в речной навигации"</a>
+<a href="http://viakviak.livejournal.com/1086839.html" target="_blank"><b>С</b>лово "Струя" близко по звучанию и смыслу к словам "ручей, река" в форме "в ручье, в реке" в смысле "часть реки" при учете обратного прочтения</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111148,15 +111170,15 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'единорог';
-nav.FindArticles N'медведь';
+nav.FindArticles N'рыба';
+nav.FindArticles N'копыто';
 nav.FindInTitle N'тонк', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
-nav.FindArticlesByLabel N'растение';
+nav.FindArticlesByLabel N'геральдика';
 nav.FindArticlesByLabel2 N'сказка', N'бог';
 nav.GetArticle 100740
-nav.GetArticle 918943
+nav.GetArticle 1153971
 nav.GetRandom;
 nav.RefCount 126559
  exec nav.GetSpecialArticles;
