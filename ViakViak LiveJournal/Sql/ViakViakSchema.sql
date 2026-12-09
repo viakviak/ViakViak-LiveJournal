@@ -42308,6 +42308,7 @@ exec spAddArticle 506356, N'Прямой перевод: Shampoo(англ:шам
 <a href="http://viakviak.livejournal.com/304534.html" target="_blank">Слово "Мещанин" - это калька со слова "местный"</a>
 <a href="http://viakviak.livejournal.com/173909.html" target="_blank">Слово "Мозг" - это калька со слова "уместить" в смысле "вмещеный в черепную коробку"</a>
 <a href="http://viakviak.livejournal.com/259188.html" target="_blank">Слово "Москва" - это калька со слова "место"</a>
+<a href="http://viakviak.livejournal.com/1505994.html" target="_blank"><b>С</b>лово "Smudge"(смаж`англ:пятно,мазок,развод,пачкать) близко по звучанию и смыслу к русскому слову "смажу" в значении "смазать"</a>
 <a href="http://viakviak.livejournal.com/263056.html" target="_blank">Профанное слово "Масть" - это калька со слово "место" в смысле "уровень иерархии"</a>
 <a href="http://viakviak.livejournal.com/172318.html" target="_blank">Я использую выражение "одно слово - это калька с другого слова" в значении "слова, которые близки как по звучанию, так и по смыслу"</a>
 </span><footer>
@@ -111137,6 +111138,89 @@ exec spAddArticle 1516594, N'Прямой перевод: Sturgeon(стЁрдж�
 ';
 GO
 
+exec spAddArticle 1516906, N'Что в имени твоём: Сутолока', N'вяк, слова', N'
+<article><header><h1 viak="word">Сутолока
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Сутолока" близко по звучанию и смыслу к слову "сталкивать" в значения "сталкиваться, толкаться"
+</span><span viak="description">
+Слово "Сутолока" близко по звучанию и смыслу к слову "сталкивать" в значения "сталкиваться, толкаться" при учете <a href="http://viakviak.livejournal.com/45219.html" target="_blank">выпадения "В"</a>
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/45219.html" target="_blank">Падение звука: В</a>
+<a href="http://viakviak.livejournal.com/717532.html" target="_blank"><b>С</b>лово "Толкать" - это калька со слова "утолщать" в смысле "прессовать, формировать"</a>
+<a href="http://viakviak.livejournal.com/1359523.html" target="_blank"><b>С</b>лово "Толкать" близко по звучанию и смыслу к слову "далеко" и обратному звучанию к слову "колотить"</a>
+<a href="http://viakviak.livejournal.com/867811.html" target="_blank"><b>С</b>лово "Колдун" - это калька с  возможного слова "глядун" и обратная калька со слова "толковать" в смысле "толкующий или заглядывающий в будущее"</a>
+<a href="http://viakviak.livejournal.com/1345548.html" target="_blank"><b>С</b>лово "Потолок" близко по звучанию и смыслу к слову "потолкли" в значении "толочь, толкать" с оттенками "поделка, падалка" в значении "падающий, ниспадающий"</a>
+<a href="http://viakviak.livejournal.com/1232636.html" target="_blank"><b>С</b>лово "Телега" близко по звучанию и смыслу к слову "толкать" в значении "легко толкаемая далеко на колесах" с оттенками "далеко, легко, лежать, колесо"</a>
+<a href="http://viakviak.livejournal.com/1359266.html" target="_blank"><b>С</b>лово "Телега" близко по звучанию и смыслу к слову "далеко"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1517196, N'Что бы это значило: Устал', N'"стать", вяк, слова', N'
+<article><header><h1 viak="word">Устал
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Устал" близко по звучанию и смыслу к словам "встал стал" в значении "остановился, остановил работу"
+</span><span viak="description">
+Слово "Устал" близко по звучанию и смыслу к словам "встал стал" в значении "остановился, остановил работу" при учете перехода "<a href="http://viakviak.livejournal.com/70680.html" target="_blank">У-В</a>".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/70680.html" target="_blank"><b>С</b>уществует устойчивый переход "[ЙеёюяУ] - В" и обратное "выпадение В"</a>
+<a href="http://viakviak.livejournal.com/756004.html" target="_blank"><b>С</b>лово "Distance"(дИстанс`англ:расстояние) - это калька с возможного русского слова "достанеца" в смысле "достанет, дотянется"</a>
+<a href="http://viakviak.livejournal.com/1315759.html" target="_blank"><b>Н</b>азвание города "Istanbul"(Истанбул`англ:Стамбул) близко по звучанию и смыслу к фразе "стан Ваала"</a>
+<a href="http://viakviak.livejournal.com/1446525.html" target="_blank"><b>Н</b>азвание столицы Казахстана "Астана" близко по звучанию и смыслу к слову "стан" в значении "становище, остановка, стоянка"</a>
+<a href="http://viakviak.livejournal.com/1445629.html" target="_blank"><b>С</b>лово "Истина" близко по звучанию и смыслу к слову "устоено" в значении "устой, установить, есть"</a>
+<a href="http://viakviak.livejournal.com/94143.html" target="_blank"><b>С</b>лово Стена находится в звуко-смысловом поле "стояние", "вытянутая", "тянущаяся", "с тенью"</a>
+<a href="http://viakviak.livejournal.com/42783.html" target="_blank"><b>С</b>лово "Сатана" - это калька со слова "стена" в смысле "останавливающий"</a>
+<a href="http://viakviak.livejournal.com/1315493.html" target="_blank"><b>Н</b>азвание страны "Эстония" близко по звучанию и смыслу со словом "стояние" в значении "стан, стоянка, становище, остановка"</a>
+<a href="http://viakviak.livejournal.com/256537.html" target="_blank"><b>И</b>мя "China"(англ:Китай, звук:чайна) - это калька с русского слова "стена" в смысле "Великая Китайская Стена"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1517455, N'Прямой перевод: Intellect(англ:интеллект,разум)', N'"пихать", english, вяк, перевод, слова', N'
+<article><header><h1 viak="translation">Intellect(англ:интеллект,разум)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Intellect(англ:интеллект,разум) разложенное как "in-tellect" близко по написанию и смыслу к английской фразе "in talkative"(ин тОкатив`англ:внутри разворчивый)
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/1098481.html" target="_blank">*Ярослав: ТОЛочь и МОЛоть... Или разговоры о "разговорах"</a> англ. TALK (разговор, говорить), англ. TELL (сказать) - от ТОЛоч, ТОЛкать, расТАЛкивать...
+
+<a href="http://viakviak.livejournal.com/595848.html" target="_blank"><b>И</b>мя "Erasmus"(Эразм) - это калька с русских слов "уразуметь, разум"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1517680, N'Новое слово: Extellect(англ:экстеллект)', N'english, вяк, мнение, наука, неожиданное, слова, технология', N'
+<article><header><h1 viak="word">Extellect(англ:экстеллект)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Extellect(англ:экстеллект) - это внешняя по отношению к человеку и человечеству когнитивная способность, что отличается от внутреннего "ин-теллекта".
+</span><span viak="description">
+Extellect(англ:экстеллект) - это внешняя по отношению к человеку и человечеству когнитивная способность, что отличается от внутреннего "ин-теллекта". Понятие "ИИ" (искусственный интеллект) несет в себе коннотацию "созданный искусственно", что в общем случае не обязательно верно. В тему: правительство США заменяет использование термина "ИИ" на "СИ" (супер-интеллект), что, указывает на разум со способностями "гораздо больше человеческого", но необязательно "нечеловеческого или искусственного".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/1517455.html" target="_blank"><b>С</b>лово "Intellect(англ:интеллект,разум) разложенное как "in-tellect" близко по написанию и смыслу к английской фразе "in talkative"(ин тОкатив`англ:внутри разворчивый)</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111152,7 +111236,7 @@ GO
 Что в имени твоём: 
 Что бы это значило:
 Прямой перевод: (`англ:)
-Что в символе твоём: | Что это могло бы значить: | Сказка - ложь: | Как это могло бы называться: | Почему это так называется: | Как это было показано: | В чем могло быть предназначение: | На что это похоже: | Что общего: | Какая разница: | Случайные мысли: | Перво-основа: | Фонетический палиндром: | Британские ученые сообщают: | Как это делается: 
+Что в символе твоём: | Что это могло бы значить: | Сказка - ложь: | Как это могло бы называться: | Почему это так называется: | Как это было показано: | В чем могло быть предназначение: | На что это похоже: | Что общего: | Какая разница: | Случайные мысли: | Перво-основа: | Фонетический палиндром: | Британские ученые сообщают: | Как это делается: | Новое слово: 
 <sub></sub>
 nav.FindArticles N'карбован'
   exec nav.GetSpecialArticles;
@@ -111170,9 +111254,9 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'рыба';
-nav.FindArticles N'копыто';
-nav.FindInTitle N'тонк', 0, 9999999;
+nav.FindArticles N'Extellect';
+nav.FindArticles N'разум';
+nav.FindInTitle N'стан', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'геральдика';
@@ -111183,8 +111267,6 @@ nav.GetRandom;
 nav.RefCount 126559
  exec nav.GetSpecialArticles;
 exec nav.GetInvalidXmlArticles
-
-<a href="https://www.youtube.com/@dai_nenashev" target="_blank">КАНАЛ НЕНАШЕВА</a>. <a href="https://www.youtube.com/watch?v=erzn89V-ybM" target="_blank">МАРК ШАГАЛ: почему у него люди летают? Самая полная и откровенная история жизни витебского художника</a>
 
 Кон-гениально! Браво! Слово "Grain" близко по звучанию и смыслу к слову "зерно" при учете переходов "Г-Ж" и "Ж-З"
 RE: https://viakviak.livejournal.com/1459911.html?thread=1376967#t1376967
