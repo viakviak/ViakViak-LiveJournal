@@ -111221,6 +111221,25 @@ Extellect(англ:экстеллект) - это внешняя по отнош
 ';
 GO
 
+exec spAddArticle 1517870, N'Что в имени твоём: Суета', N'"стать", вяк, слова', N'
+<article><header><h1 viak="word">Суета
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Суета" близко по звучанию и смыслу к слову "суёт" в значении "совать соваться сновать"
+</span><span viak="description">
+Слово "Суета" близко по звучанию и смыслу к слову "сует" в значении "совать соваться сновать". В тему: "куда суёшься?", "совать нос не в свои дела", "не суйся, куда не просят".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/365579.html" target="_blank"><b>С</b>лово "Свая" - это калька со слова "совать"</a>
+<a href="http://viakviak.livejournal.com/257516.html" target="_blank"><b>С</b>лова "Сев" - это калька со слова "Совать"</a>
+<a href="http://viakviak.livejournal.com/1516906.html" target="_blank"><b>С</b>лово "Сутолока" близко по звучанию и смыслу к слову "сталкивать" в значения "сталкиваться, толкаться"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111255,7 +111274,7 @@ nav.FindArticles N'карбован'
 SELECT COUNT(*) FROM dbo.Article  
 
 nav.FindArticles N'Extellect';
-nav.FindArticles N'разум';
+nav.FindArticles N'совать';
 nav.FindInTitle N'стан', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
