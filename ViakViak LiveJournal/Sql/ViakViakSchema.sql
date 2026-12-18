@@ -22285,22 +22285,29 @@ GO
 exec spAddArticle 195439, N'Что в имени твоём: Вибрация', N'вяк, материя, музыка, слова, технология', N'
 <article><header><h1 viak="word">Вибрация
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
-Слово "Вибрация" - это калька со слова "Образ"
+Слово "Вибрация" - это калька с фразы "в образе"
 </span><span viak="description">
-Слово "Вибрация" - это калька со слова "Образ" при учете переходов "<a href="http://viakviak.livejournal.com/45394.html" target="_blank">В-Б</a>" и "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Ц-С/З</a>"
+Слово "Вибрация" - это калька с фразы "в образе" при учете перехода "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Ц-С/З</a>"
 </span><h3>Ссылки</h3><span viak="reference">
 <a href="https://youtu.be/h9MvKrNBjJ8?t=2231" target="_blank">Александр Пыжиков. Истинный смысл русских заговорных практик</a>. "...Алатырь-камень - источник всех вибраций..."
 <a href="http://viakviak.livejournal.com/193858.html" target="_blank">Компонента: М - муть, смесь, месить, замес, зачать</a>
 <a href="http://viakviak.livejournal.com/110918.html" target="_blank">На тему: Сердце, Герц (единица измерения частоты) и Секунда</a>
 <a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
-<a href="http://viakviak.livejournal.com/45394.html" target="_blank">Переход Б - В</a>
 <a href="http://viakviak.livejournal.com/15463.html" target="_blank">Прямой перевод: Alert(англ:сигнал тревоги)</a>
 <a href="http://viakviak.livejournal.com/188397.html" target="_blank">Что в имени твоём: Мелодия</a>
 <a href="http://viakviak.livejournal.com/188528.html" target="_blank">Что в имени твоём: Музыка</a>
 <a href="http://viakviak.livejournal.com/152045.html" target="_blank">Что в имени твоём: Песня</a>
+<a href="http://viakviak.livejournal.com/110918.html" target="_blank"><b>П</b>редставляется, что "Герц" может связывать слова "сердце" и "секунда" в смысле "частота", "периодичность"</a>
+<a href="http://viakviak.livejournal.com/1502416.html" target="_blank"><b>С</b>лово "Acoustic"(акУстик`англ:звуковой,слуховой) близко по звучанию и смыслу к русской фразе "эхо стих" в значении "стихание эха"</a>
+<a href="http://viakviak.livejournal.com/254787.html" target="_blank"><b>А</b>нглийское слово "Frequency"(англ:частота) - это калька с русского слова "вращения"</a>
+<a href="http://viakviak.livejournal.com/1455861.html" target="_blank"><b>С</b>лово "Rhythm"(англ:ритм) близко по звучаниу и смыслу к русским словам "рядом, рядами" в значении "период, звуко-ряд"</a>
+<a href="http://viakviak.livejournal.com/1393901.html" target="_blank"><b>Ф</b>раза "Малиновый звон" близка по звучанию и смыслу к фразе "маленький звон" в значении "звон маленьких колоколов"</a>
+<a href="http://viakviak.livejournal.com/260631.html" target="_blank"><b>С</b>лово "Ритм" - это обратная калька со слова "метр" в смысле "измерение частоты"</a>
+<a href="http://viakviak.livejournal.com/254395.html" target="_blank"><b>С</b>лово "Тон" - это калька со слова "тянуть"</a>
 </span><footer>
 <a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
 <a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
 </footer></article>
 ';
 GO
@@ -60855,7 +60862,7 @@ exec spAddArticle 786281, N'Что в имени твоём: Буква', N'"б�
 
 <a href="http://viakviak.livejournal.com/33360.html" target="_blank">Переход Г/K - Х</a>
 <a href="http://viakviak.livejournal.com/16646.html" target="_blank">Book(англ:книга) = Бук(ва) Бук(и)</a>
-<a href="http://viakviak.livejournal.com/25986.html" target="_blank">Имя "Бог" - это калька со слова "бег" в смысле "движение"</a>
+<a href="http://viakviak.livejournal.com/940578.html" target="_blank"><b>С</b>лово "Бог" - это калька со слова "бык", символа "вола лик" в смысле "великий" в значении "повелитель"</a>
 <a href="http://viakviak.livejournal.com/12976.html" target="_blank">Имя "Яхве" - это обратная калька с русского слова "бог"</a>
 <a href="http://viakviak.livejournal.com/547493.html" target="_blank">Слово "Чеканить" - это калька с возможного слова "стуканить" в смысле "стучать"</a>
 <a href="http://viakviak.livejournal.com/132034.html" target="_blank">Слово "Кирпич" - это калька со слова "крепче" в смысле "крепкий"</a>
@@ -111240,6 +111247,50 @@ exec spAddArticle 1517870, N'Что в имени твоём: Суета', N'"с
 ';
 GO
 
+exec spAddArticle 1518224, N'Что в символе твоём: Claude', N'вяк, символ, эзотерика', N'
+<article><header><h1 viak="opinion">Claude
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Символ Claude компании Антропик из Сан-Франциско в Калифорнии представляет собой стилистическое изображение детского анального отверстия
+</span><span viak="description">
+Гугл поиск дает такое описание:
+
+Символ Claude представляет собой лучистую «звезду» или абстрактный знак, напоминающий звездочку, выполненный в теплом глиняно-оранжевом цвете...
+Цвет и восприятие: В сочетании с тёплыми нейтральными тонами и лаконичным шрифтовым логотипом с засечками, тёплый глиняно-оранжевый оттенок придаёт бренду органичный, ориентированный на человека облик — в противовес холодной, «роботизированной» технологической эстетике.
+
+А вот что люди накопали:
+
+Наиболее очевидная отсылка к Воннегуту обнаруживается в романе «Завтрак для чемпионов»: там писатель изобразил простую звездочку и подписал её словом «asshole»(англ:дыра в жопе) — это был его излюбленный приём: сбивать спесь с претенциозных вещей при помощи грубой, «туалетной» лексики. Логотип Claude, представляющий собой радиально расходящиеся лучи, настолько напоминает этот символ, что читатель Воннегута почти наверняка проведёт такую ​​параллель — и наверняка посчитает забавным, что серьёзная компания в сфере искусственного интеллекта выбрала именно такой знак в качестве своего фирменного символа.
+
+Анальное отверстие взрослого человека обычно темное или даже черное - такое как его и нарисовал Воннегут. А это значит, что свежая, «...теплом глиняно-оранжевом цвете...» не «засранная» с годами жопа принадлежит не взрослому человеку, а ребенку.
+Никаких выводов не делаю, но дизайнеры из Сан-Франциско наверно были в теме, и скорее всего, никаких шуток там не было - просто толстый такой намёк для своих.
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1518792, N'Что в имени твоём: Genghis Khan(гЭнгиз хан`англ:Чингисхан)', N'english, вяк, слова, имя, перевод, титул', N'
+<article><header><h1 viak="name">Genghis Khan(гЭнгиз хан`англ:Чингисхан)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Имя "Genghis Khan"(гЭнгиз хан`англ: Чингисхан) близко по звучанию и смыслу к английской фразе "Kings khan"(кингс хан`англ:Хан королей)
+</span><span viak="description">
+Имя "Genghis Khan"(гЭнгиз хан`англ: Чингисхан) близко по звучанию и смыслу к английской фразе "Kings khan"(кингс хан`англ:Хан королей) при учете переходов "Ч-К" и "З-С".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
+<a href="http://viakviak.livejournal.com/29208.html" target="_blank">Переход: Ч - К</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111274,11 +111325,11 @@ nav.FindArticles N'карбован'
 SELECT COUNT(*) FROM dbo.Article  
 
 nav.FindArticles N'Extellect';
-nav.FindArticles N'совать';
-nav.FindInTitle N'стан', 0, 9999999;
+nav.FindArticles N'Чингисхан';
+nav.FindInTitle N'Бог', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
-nav.FindArticlesByLabel N'геральдика';
+nav.FindArticlesByLabel N'музыка';
 nav.FindArticlesByLabel2 N'сказка', N'бог';
 nav.GetArticle 100740
 nav.GetArticle 1153971
@@ -111289,6 +111340,7 @@ exec nav.GetInvalidXmlArticles
 
 Кон-гениально! Браво! Слово "Grain" близко по звучанию и смыслу к слову "зерно" при учете переходов "Г-Ж" и "Ж-З"
 RE: https://viakviak.livejournal.com/1459911.html?thread=1376967#t1376967
+https://www.livejournal.com/support/request/?id=2236365&auth=pv2hak732ka7kem
 
 <iframe style="max-width: 100%" src="https://viakviak.livejournal.com/282568.html?embed" width="502" height="335" frameborder="0"></iframe>
 */
