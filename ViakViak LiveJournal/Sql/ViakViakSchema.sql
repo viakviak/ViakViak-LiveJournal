@@ -67907,7 +67907,7 @@ exec spAddArticle 936540, N'Что в имени твоём: Праща', N'"в�
 ';
 GO
 
-exec spAddArticle 936936, N'Что в имени твоём: Кошель', N'', N'
+exec spAddArticle 936936, N'Что в имени твоём: Кошель', N'вяк, слова', N'
 <article><header><h1 viak="word">Кошель
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
 Слово "Кошель" - это калька со слова "кожа" в смысле "из кожи" с оттенком "хожение, ходить"
@@ -111291,6 +111291,43 @@ exec spAddArticle 1518792, N'Что в имени твоём: Genghis Khan(гЭ�
 ';
 GO
 
+exec spAddArticle 1518904, N'Что в имени твоём: Ванная', N'"вон", вяк, дом, слова', N'
+<article><header><h1 viak="word">Ванная
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Ванная" близко по звучанию и смыслу к слову "вонная" в значении "воняющая"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/548441.html" target="_blank"><b>С</b>лово "Ванна" - это калька со слова "вон" в смысле "с отверстием для выхода воды"</a>
+<a href="http://viakviak.livejournal.com/145137.html" target="_blank"><b>С</b>лово "Вонь" - это калька со слова "вынь"</a>
+<a href="http://viakviak.livejournal.com/366240.html" target="_blank"><b>И</b>мя "Иван" - это калька со слов "вон, вынуть" в смысле "новорожденный", а также "сын"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1519310, N'Что в имени твоём: Клюв', N'вяк, слова, "лик", "гулять"', N'
+<article><header><h1 viak="word">Клюв
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Клюв" близко по звучанию и смыслу к слову "уколов" в значении "для укалывания" с оттенком "голова, на голове"
+</span><span viak="description">
+Слово "Клюв" близко по звучанию и смыслу к слову "уколов" в значении "для уколов" с оттенком "голова, на голове" при учете перехода "<a href="http://viakviak.livejournal.com/33634.html" target="_blank">К-Г</a>"
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/33634.html" target="_blank">Переход "звонкий-глухой"</a>
+<a href="http://viakviak.livejournal.com/209342.html" target="_blank"><b>С</b>лово "Голова" - это обратная калька со слова "положить"</a>
+<a href="http://viakviak.livejournal.com/440161.html" target="_blank"><b>С</b>лово "Голова" - это калька с возможного слова "гулявая" в смысле "гулять, двигаться" в значении "подвижная"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111324,9 +111361,9 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'Extellect';
-nav.FindArticles N'Чингисхан';
-nav.FindInTitle N'Бог', 0, 9999999;
+nav.FindArticles N'голова';
+nav.FindArticles N'Кошка';
+nav.FindInTitle N'голова', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'музыка';
@@ -111341,6 +111378,8 @@ exec nav.GetInvalidXmlArticles
 Кон-гениально! Браво! Слово "Grain" близко по звучанию и смыслу к слову "зерно" при учете переходов "Г-Ж" и "Ж-З"
 RE: https://viakviak.livejournal.com/1459911.html?thread=1376967#t1376967
 https://www.livejournal.com/support/request/?id=2236365&auth=pv2hak732ka7kem
+
+937967,
 
 <iframe style="max-width: 100%" src="https://viakviak.livejournal.com/282568.html?embed" width="502" height="335" frameborder="0"></iframe>
 */
