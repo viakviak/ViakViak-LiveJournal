@@ -38120,6 +38120,7 @@ exec spAddArticle 426872, N'Что в имени твоём: Волна', N'вя
 <a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
 <a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
 <a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
 </footer></lj-cut></article>
 ';
 GO
@@ -102541,6 +102542,7 @@ exec spAddArticle 1379682, N'Что бы это значило: Езда', N'"с
 <a href="http://viakviak.livejournal.com/388202.html" target="_blank"><b>С</b>лово "Суд" - это калька со слова "сидеть" в смысле "заседать"</a>
 <a href="http://viakviak.livejournal.com/966101.html" target="_blank"><b>С</b>лово "Суть" - это калька со слов "садить, осадок"</a>
 <a href="http://viakviak.livejournal.com/755911.html" target="_blank"><b>С</b>лово "Таз" - это обратная калька со слова "зад" в смысле "сядь, сидеть"</a>
+<a href="http://viakviak.livejournal.com/81929.html" target="_blank"><b>Т</b>уз находится в фонетико-смысловом поле "суд, сидеть, весть, есть, суть, стоять, тяжелый, тужить, жуть, тяжба, судьба"</a>
 <a href="http://viakviak.livejournal.com/1177378.html" target="_blank"><b>С</b>лово "Citadel"(сытАдэл`англ:цитадель) разложенное как "city-del" близко по звучанию и смыслу к русской фразе "осад делать" в значении "осадить, городить"</a>
 <a href="http://viakviak.livejournal.com/1177314.html" target="_blank"><b>С</b>лово "City"(сЫти`англ:город) близко по звучанию и смыслу к русскому слову "осада" в значении "осадить, огородить, сидеть, высидеть"</a>
 <a href="http://viakviak.livejournal.com/81929.html" target="_blank"><b>Т</b>уз находится в фонетико-смысловом поле "суд, сидеть, весть, есть, суть, стоять, тяжелый, тужить, жуть, тяжба, судьба"</a>
@@ -111328,6 +111330,58 @@ exec spAddArticle 1519310, N'Что в имени твоём: Клюв', N'вя�
 ';
 GO
 
+exec spAddArticle 1519368, N'Что в имени твоём: Кирка', N'Кирка', N'
+<article><header><h1 viak="word">Кирка
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Кирка" близко по звучанию и смыслу к слову "ковыряка" в значении "для ковыряния"
+</span><span viak="description">
+Слово "Кирка" близко по звучанию и смыслу к слову "ковыряка" в значении "для ковыряния" при учете <a href="http://viakviak.livejournal.com/45219.html" target="_blank">выпадения "В"</a>
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/45219.html" target="_blank">Падение звука: В</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1519867, N'Прямой перевод: Pitch Dark(пич дарк`англ:кромешная тьма)', N'"пусто", слова, перевод, english, вяк', N'
+<article><header><h1 viak="translation">Pitch Dark(пич дарк`англ:кромешная тьма)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Pitch"(пич`англ:смола,деготь,подача) во фразе "Pitch Dark"(пич дарк`англ:кромешная тьма) близко по звучанию к русскому слову "печь" в значении "печная темнота"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/248552.html" target="_blank"><b>С</b>лово "Печь" - это калька со слова "пусто"</a>
+<a href="http://viakviak.livejournal.com/763898.html" target="_blank"><b>С</b>лово "Печать" - это калька со слова "печёт" в смысле "печь, нагревать", что является главной технологической операцией наложения печати</a>
+<a href="http://viakviak.livejournal.com/433762.html" target="_blank"><b>С</b>лово "Спичка" - это калька со слова "спечка" в смысле "спеченное" как указание на технологию изготовления</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1520317, N'Прямой перевод: Donate(дОнэйт`англ:пожертвовать,дарить)', N'english, вяк, слова, перевод', N'
+<article><header><h1 viak="translation">Donate(дОнэйт`англ:пожертвовать,дарить)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Donate"(дОнэйт`англ:пожертвовать,дарить) близко по звучанию и смыслу к русской фразе "да-нате" в значении "возьмите"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/1321231.html" target="_blank"><b>С</b>лово "Thank"(англ:благодарить) близко по звучанию и смыслу к русскому слову "деньги". Фраза "Thank you"(англ:благодарю тебя) имеет смысл "деньги тебе" как пожелание благополучия</a>
+<a href="http://viakviak.livejournal.com/1221386.html" target="_blank"><b>С</b>лово "Деньги" близко по звучанию и смыслу к слову "данник" в значении "дань, дать" с оттенком "знак"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111361,12 +111415,12 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'голова';
+nav.FindArticles N'Кувшин';
 nav.FindArticles N'Кошка';
-nav.FindInTitle N'голова', 0, 9999999;
+nav.FindInTitle N'дарить', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
-nav.FindArticlesByLabel N'музыка';
+nav.FindArticlesByLabel N'сказка';
 nav.FindArticlesByLabel2 N'сказка', N'бог';
 nav.GetArticle 100740
 nav.GetArticle 1153971
