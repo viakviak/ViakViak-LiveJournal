@@ -111384,7 +111384,7 @@ exec spAddArticle 1520317, N'Прямой перевод: Donate(дОнэйт`а
 ';
 GO
 
-exec spAddArticle , N'Прямой перевод: Suit(сют`англ:подходить,костюм,иск,масть карт)', N'вяк, english, перевод, слова', N'
+exec spAddArticle 1520431, N'Прямой перевод: Suit(сют`англ:подходить,костюм,иск,масть карт)', N'вяк, english, перевод, слова', N'
 <article><header><h1 viak="translation">Suit(сют`англ:подходить,костюм,иск,масть карт)
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
 Слово "Suit"(сют`англ:подходить,костюм,иск,масть карт) близко по звучанию и смыслу к русскому звучанию "сять" слова "сядь" в значении "сидеть, сажать" и производным от состояния: "сидеть на, при-ложить, при-кладывать, под-ходить"
@@ -111394,6 +111394,50 @@ exec spAddArticle , N'Прямой перевод: Suit(сют`англ:подх
 <a href="http://viakviak.livejournal.com/621530.html" target="_blank"><b>С</b>лово "Стоять" - это калька со слова "жать" в прошедшей форме в смысле "нажимать, оказывать давление"</a>
 <a href="http://viakviak.livejournal.com/394423.html" target="_blank"><b>С</b>лово "Ход" - это обратная калька от слова "дух" в смысле "одушевленный" в значении "способный к движению"</a>
 <a href="http://viakviak.livejournal.com/1379682.html" target="_blank"><b>С</b>лово "Езда" близко по звучанию и смыслу к словам "зад, сидя" в значении "передвижение сидя"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1520765, N'Прямой перевод: Select(`англ:выбирать,сортировать)', N'вяк, слова, перевод, "лик", english', N'
+<article><header><h1 viak="translation">Select(`англ:выбирать,сортировать)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Select"(сэлЭкт`англ:выбирать,сортировать) близко по звучанию и смыслу к русскому слову "сличать"
+</span><span viak="description">
+Слово "Select"(сэлЭкт`англ:выбирать,сортировать) близко по звучанию и смыслу к русскому слову "сличать" при учете перехода "<a href="http://viakviak.livejournal.com/29208.html" target="_blank">К-Ч</a>" как в словах "лик-личико".
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/29208.html" target="_blank">Переход: Ч - К</a>
+<a href="http://viakviak.livejournal.com/344623.html" target="_blank"><b>С</b>лово "Лик" - это калька со слова "лить" в смысле "обливаемый"</a>
+<a href="http://viakviak.livejournal.com/350876.html" target="_blank"><b>С</b>лово "Лик" - это обратная калька со слова "коло" в смысле "округлое"</a>
+<a href="http://viakviak.livejournal.com/970072.html" target="_blank"><b>С</b>лово "Лик" - это калька со слова "лежать" в смысле "относительно плоская поверхность головы" так же как и "чело"</a>
+<a href="http://viakviak.livejournal.com/208329.html" target="_blank"><b>С</b>лово "Облик" - это обратная калька со слова "голова"</a>
+<a href="http://viakviak.livejournal.com/1066330.html" target="_blank"><b>С</b>вобода личности как основа торговли</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
+exec spAddArticle 1521101, N'Прямой перевод: Help(хэлп`англ:помощь)', N'"лик", вяк, слова, english, перевод, наоборот', N'
+<article><header><h1 viak="translation">Help(хэлп`англ:помощь)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Help"(хэлп`англ:помощь) близко по обратному звучанию и смыслу к русскому слову "плохо" интерпретированное как обращение за помощью
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/409422.html" target="_blank"><b>А</b>нглийское слово "Help"(англ:помощь,звук:хэлп) - это калька с русского слова "холоп" в смысле "помощь"</a>
+<a href="http://viakviak.livejournal.com/115588.html" target="_blank"><b>П</b>лохо - это калька со слов "плаха", полыхать, "плакать", "плач", "палка", "получать", "плечо"</a>
+<a href="http://viakviak.livejournal.com/115215.html" target="_blank"><b>С</b>лово "Хорошо" - это калька со слова "краше" в смысле "красиво", "прекрасно"</a>
+<a href="http://viakviak.livejournal.com/282568.html" target="_blank"><b>С</b>лово "Хлеб" лежит в звуко-смысловом поле "хлябь хлебать влага главный голова волочить"</a>
+<a href="http://viakviak.livejournal.com/219160.html" target="_blank"><b>С</b>лово "Плечо" - это калька со слов "положить, полка"</a>
+<a href="http://viakviak.livejournal.com/971571.html" target="_blank"><b>С</b>лово "Клоп" - это обратная калька со слова "плохой"</a>
+<a href="http://viakviak.livejournal.com/691133.html" target="_blank"><b>С</b>лово "Плакать" - это калька с фразы "по лику" в смысле "слезы по лицу"</a>
 </span><footer>
 <a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
 <a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
@@ -111436,9 +111480,9 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'сидеть';
+nav.FindArticles N'плохо';
 nav.FindArticles N'Кошка';
-nav.FindInTitle N'дарить', 0, 9999999;
+nav.FindInTitle N'лич', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
 nav.FindInDescription N'Script', 0, 9999999;
 nav.FindArticlesByLabel N'сказка';
