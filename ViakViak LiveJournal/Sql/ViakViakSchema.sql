@@ -108972,12 +108972,14 @@ exec spAddArticle 1470196, N'Что в имени твоём: Пейсах(Па�
 ';
 GO
 
-exec spAddArticle 1470701, N'Как это было показано: Ипполит', N'вяк, имя, искусство, слова, эзотерика', N'
+exec spAddArticle 1470701, N'Как это было показано: Ипполит', N'2x, вяк, имя, искусство, слова, эзотерика', N'
 <article><header><h1 viak="name">Ипполит
 </h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
-Имя "Ипполит" было обыграно как "полит, облит" в кинофильме "Ирония судьбы, или С лёгким паром!" в полном соответствии канонам сказок которые разворачиваюстя как описание имени героя
+Имя "Ипполит" было обыграно как "и полит в пальто" в кинофильме "Ирония судьбы, или С лёгким паром!" в полном соответствии канонам сказок которые разворачиваются как описание имени героя
 </span><span viak="description">
 </span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="https://lengvizdika.livejournal.com/3083064.html?thread=35525688#t35525688" target="_blank">Comment</a> from <a href="https://hypershtopor.livejournal.com/" target="_blank">hypershtopor</a> Причем, не просто "облит", а облит в пальто...
+
 <a href="http://viakviak.livejournal.com/37588.html" target="_blank"><b>Н</b>ескольких слов из названия, имен автора, и может ещё нескольких ключевых слов достаточно для генерации канвы рассказа методом поиска в звуко-смысловых полях</a>
 <a href="http://viakviak.livejournal.com/8744.html" target="_blank"><b>В</b>ыражение "Золотой Телец" - это палиндром и обратная калька с фразы "золото-золото" в смысле "много золота"</a>
 </span><footer>
@@ -111382,6 +111384,25 @@ exec spAddArticle 1520317, N'Прямой перевод: Donate(дОнэйт`а
 ';
 GO
 
+exec spAddArticle , N'Прямой перевод: Suit(сют`англ:подходить,костюм,иск,масть карт)', N'вяк, english, перевод, слова', N'
+<article><header><h1 viak="translation">Suit(сют`англ:подходить,костюм,иск,масть карт)
+</h1></header><h3><a href="https://viakviak.livejournal.com/76661.html#method" target="_blank">Предположение</a></h3><span viak="summary">
+Слово "Suit"(сют`англ:подходить,костюм,иск,масть карт) близко по звучанию и смыслу к русскому звучанию "сять" слова "сядь" в значении "сидеть, сажать" и производным от состояния: "сидеть на, при-ложить, при-кладывать, под-ходить"
+</span><span viak="description">
+</span><lj-cut><br/><h3>Ссылки</h3><span viak="reference">
+<a href="http://viakviak.livejournal.com/621667.html" target="_blank"><b>С</b>лово "Сидеть" - это калька со слова "жать" в прошедшей форме в смысле "нажимать, оказывать давление"</a>
+<a href="http://viakviak.livejournal.com/621530.html" target="_blank"><b>С</b>лово "Стоять" - это калька со слова "жать" в прошедшей форме в смысле "нажимать, оказывать давление"</a>
+<a href="http://viakviak.livejournal.com/394423.html" target="_blank"><b>С</b>лово "Ход" - это обратная калька от слова "дух" в смысле "одушевленный" в значении "способный к движению"</a>
+<a href="http://viakviak.livejournal.com/1379682.html" target="_blank"><b>С</b>лово "Езда" близко по звучанию и смыслу к словам "зад, сидя" в значении "передвижение сидя"</a>
+</span><footer>
+<a href="https://viakviak.livejournal.com/76661.html" target="_blank">[Метод анализа образования простых слов]</a>
+<a href="http://viakviak.livejournal.com/242198.html" target="_blank">[Обобщенная схема звуко-переходов]</a>
+<a href="https://viakviak.livejournal.com/765.html" target="_blank">[Главная страница]</a>
+Словарик: <a href="http://viakviak.livejournal.com/527046.html" target="_blank">A...</a> | <a href="http://viakviak.livejournal.com/780346.html" target="_blank">D...</a> | <a href="http://viakviak.livejournal.com/527264.html" target="_blank">G...</a> | <a href="http://viakviak.livejournal.com/1102529.html" target="_blank">N...</a> | <a href="http://viakviak.livejournal.com/527436.html" target="_blank">S...</a> | <a href="http://viakviak.livejournal.com/527864.html" target="_blank">А...</a> | <a href="http://viakviak.livejournal.com/527934.html" target="_blank">Г...</a> | <a href="http://viakviak.livejournal.com/528263.html" target="_blank">К...</a> | <a href="http://viakviak.livejournal.com/528472.html" target="_blank">М...</a> | <a href="http://viakviak.livejournal.com/528727.html" target="_blank">П...</a> | <a href="http://viakviak.livejournal.com/529029.html" target="_blank">С...</a> | <a href="http://viakviak.livejournal.com/1102721.html" target="_blank">Т...</a> | <a href="http://viakviak.livejournal.com/529350.html" target="_blank">У...</a>   <sub><i>Jul  4 2024  6:33PM</i></sub><br/>
+</footer></lj-cut></article>
+';
+GO
+
 /*
 
 exec spAddArticle , N'', N'', N'
@@ -111415,7 +111436,7 @@ nav.FindArticles N'карбован'
 
 SELECT COUNT(*) FROM dbo.Article  
 
-nav.FindArticles N'Кувшин';
+nav.FindArticles N'сидеть';
 nav.FindArticles N'Кошка';
 nav.FindInTitle N'дарить', 0, 9999999;
 nav.FindInSummary N'ПОЛ', 0, 9999999
